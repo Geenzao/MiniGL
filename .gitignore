@@ -1,32 +1,33 @@
-# Prerequisites
-*.d
+# Dossiers de build CMake / Visual Studio
+build/
+out/
+.vs/
+.vscode/
+cmake-build-*/
 
-# Compiled Object files
-*.slo
-*.lo
+# Fichier généré par CMake depuis MiniGLConfig.h.in
+src/MiniGLConfig.h
+
+# Sorties de compilation
 *.o
 *.obj
-
-# Precompiled Headers
-*.gch
-*.pch
-
-# Compiled Dynamic libraries
+*.lib
+*.a
 *.so
 *.dylib
 *.dll
-
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
-*.lai
-*.la
-*.a
-*.lib
-
-# Executables
 *.exe
-*.out
-*.app
+*.ilk
+*.pdb
+*.exp
+bin/Debug/
+bin/Release/
+bin/RelWithDebInfo/
+bin/MinSizeRel/
+
+# Réglages locaux ImGui
+imgui.ini
+
+# Exceptions : fichiers nécessaires au build et à l'exécution
+!lib/glfw3.lib
+!bin/resources/models/*.obj
